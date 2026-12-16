@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=00BFFF&center=true&vCenter=true&width=1100&height=130&lines=VALEX+EXECUTOR+2026;ROBLOX+SCRIPT+%7C+ESP+%7C+AIMBOT;POWERED+BY+VALEX" alt="Valex Executor 2026" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a0d45880-7f67-4306-b145-e8714d7f6ceb" />
 
 <br/>
 
